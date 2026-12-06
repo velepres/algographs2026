@@ -75,7 +75,6 @@ def push_relabel(N, edges, S, T, use_global=False, use_gap=False, time_limit=60,
         while queue:
             v = queue.popleft()
             for u in neighbors[v]:
-                # Из u в v должно быть остаточное ребро.
                 if new_height[u] == N and u != S and G[u][v] > 0:
                     new_height[u] = new_height[v] + 1
                     queue.append(u)
